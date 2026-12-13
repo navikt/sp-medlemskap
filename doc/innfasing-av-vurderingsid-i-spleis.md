@@ -6,7 +6,7 @@ Hovedgrepet var å skille id fra vurdering. Alle vilkårsgrunnlag fikk først en
 
 Historikken, den generelle oppskriften og planen for medlemskap bruker de samme stegene 1–10 med samme navn. Steg 5 betyr altså det samme i alle tre delene. Historikken følger stegene, ikke datoene: Noen steg ble gjort parallelt, og tidslinjen viser hvilket steg hver commit hører til.
 
-Datoene under er commit-datoer. Lenkene peker til [navikt/helse-spleis](https://github.com/navikt/helse-spleis) og [navikt/helse-sp-vilkarsproving](https://github.com/navikt/helse-sp-vilkarsproving).
+Datoene under er commit-datoer. Lenkene peker til [navikt/sp-spleis](https://github.com/navikt/sp-spleis) og [navikt/sp-vilkarsproving](https://github.com/navikt/sp-vilkarsproving).
 
 ## Innhold
 
@@ -29,36 +29,36 @@ Datoene under er commit-datoer. Lenkene peker til [navikt/helse-spleis](https://
 
 | Steg | Dato | Repo | Hva | Commit |
 |---|---|---|---|---|
-| 1 | 12.–18.08 | spleis | Vilkårsprøving som modul i Spleis, deretter skilt ut | [`f2fecef`](https://github.com/navikt/helse-spleis/commit/f2fecef69576ca7cf5376af61ca6af4754ec05af), [`a3fbbbd`](https://github.com/navikt/helse-spleis/commit/a3fbbbd01c6d0d8719b4535aa7087ec02a635a76) |
-| 1 | 18.08 | sp-vilkarsproving | Nytt repo med kode kopiert fra Spleis | [`ca09b71`](https://github.com/navikt/helse-sp-vilkarsproving/commit/ca09b717cf7d2fefb64b2f9d2f048547f913b51f) |
-| 2 | 19.08 | spleis | Migrering V345 lages, men kobles ikke inn | [`9eb7b5b`](https://github.com/navikt/helse-spleis/commit/9eb7b5b5bac131806ad265229693463677ae42af) |
-| 2 | 20.08 | spleis | V345 kobles inn sammen med id på nye grunnlag | [`ba7997e`](https://github.com/navikt/helse-spleis/commit/ba7997eed67ee12f8430c929d8c50d9f14a20891) |
-| 3 | 20.08 | spleis | Id-en i Spanner og GraphQL, API for opptjeningsvurderinger | [`0bbd37f`](https://github.com/navikt/helse-spleis/commit/0bbd37fe802171e0a5f68238a1eddc25984aae2a), [`471e637`](https://github.com/navikt/helse-spleis/commit/471e6376658781b9f50f75e41bb743468c156db5), [`ce26986`](https://github.com/navikt/helse-spleis/commit/ce26986e8367afa916ac47cc80d706a084c40c41) |
-| 2 | 20.08 | spleis | Overstyring av arbeidsforhold gir ny id | [`41c5dbe`](https://github.com/navikt/helse-spleis/commit/41c5dbe433f0a56b128df1713ee3b994e051c455), [`a220fa8`](https://github.com/navikt/helse-spleis/commit/a220fa82ba1b768842a0b6558e03e8c0370bfce8) |
-| 2 | 21.08 | spleis | V346 skriver id-ene på nytt | [`ae4f266`](https://github.com/navikt/helse-spleis/commit/ae4f266afc73f55e3a77ee81f0d3ee89dc3698ca) |
-| 3 | 21.08 | spleis | API-et håndterer selvstendig | [`7234c73`](https://github.com/navikt/helse-spleis/commit/7234c73d5fe89cb7b96cd565f4d3cd2fe0d06b75) |
-| 4 | 21.–24.08 | spleis | `EndretVurderingPåSkjæringstidspunkt` og river for `endret_opptjeningsvurdering` | [`d1effe9`](https://github.com/navikt/helse-spleis/commit/d1effe9b1e2bd40b93b888a9af499d43f01921fa), [`ae050bc`](https://github.com/navikt/helse-spleis/commit/ae050bc6efa53c87e8215b4bc9001abd86e714ab) |
-| 5 | 24.08 | sp-vilkarsproving | Spør Spleis-API-et når id-en er ukjent | [`1646375`](https://github.com/navikt/helse-sp-vilkarsproving/commit/1646375c7c330325a617f2b49ae437b471846204) |
-| 6 | 26.08 | spleis | `OpptjeningsvurderingResultat` bak toggle i dev | [`4a93e5e`](https://github.com/navikt/helse-spleis/commit/4a93e5e89fc4577383d437ac28a2bbd47dceef89) |
-| 3 | 26.08 | spleis | Id-en i GraphQL også for Infotrygd-grunnlag | [`26a0148`](https://github.com/navikt/helse-spleis/commit/26a014896a49cd2acecb4afa8b90cd32c92965f5) |
-| 5 | 27.08 | sp-vilkarsproving | Deploy til prod | [`b2d522d`](https://github.com/navikt/helse-sp-vilkarsproving/commit/b2d522d8420292b625289c1afbbb931ad2592665) |
-| 6 | 27.08 | spleis | `OpptjeningsvurderingResultat` i prod, toggle og reserveløsning fjernet | [`4e6d1ab`](https://github.com/navikt/helse-spleis/commit/4e6d1ab6ac4ee2f78003484ac2ac84fd7ef4f9ab), [`b969787`](https://github.com/navikt/helse-spleis/commit/b96978799eb100d22aec33202e544fd0036ce3ad) |
-| 7 | 27.08 | spleis | `Opptjeningsvurdering`-behov bak toggle i dev | [`d8558c8`](https://github.com/navikt/helse-spleis/commit/d8558c8dc7fdf4a16ccb5a703a975cbf652e508e) |
-| 3 | 28.09 | spleis | `opprettet` på vurderingene i API-et | [`d99ba29`](https://github.com/navikt/helse-spleis/commit/d99ba29dbf96d9f50439e1f00fc99b416edd99eb) |
-| 7 | 01.10 | spleis | `Opptjeningsvurdering`-behov i prod | [`7f0a89f`](https://github.com/navikt/helse-spleis/commit/7f0a89fd90049609bd4944cdc47b707f059b8f50) |
-| 7 | 01.10 | sp-vilkarsproving | Sammenligner egen vurdering med Spleis sin | [`a0329a9`](https://github.com/navikt/helse-sp-vilkarsproving/commit/a0329a91d199f415cbe3bf03f7b28a972853cdc9) |
-| 8 | 05.10 | sp-vilkarsproving | Migrering av historikk ved oppslag og `person_avstemming` i dev | [`dc66b08`](https://github.com/navikt/helse-sp-vilkarsproving/commit/dc66b08933a38c9702664b1d2c40448c72abae3f), [`82bd9f4`](https://github.com/navikt/helse-sp-vilkarsproving/commit/82bd9f48c9b22cfe3193d2842f155c0fdac2230a) |
-| 7 | 08.10 | sp-vilkarsproving | Sammenligning fjernet etter en uke uten avvik | [`f30c7a5`](https://github.com/navikt/helse-sp-vilkarsproving/commit/f30c7a5c89fe66ce008bcc54c415fb4892d0acf8) |
-| 8 | 08.–11.10 | sp-vilkarsproving | `person_avstemming` i prod, skrudd av og på igjen | [`72fa081`](https://github.com/navikt/helse-sp-vilkarsproving/commit/72fa081d5887378055ad0cbaf9503a519353ab3a), [`bbc5e78`](https://github.com/navikt/helse-sp-vilkarsproving/commit/bbc5e78bbd4d2966ebd15d2b3e1e0d304492a08c), [`755c51a`](https://github.com/navikt/helse-sp-vilkarsproving/commit/755c51a371001f137263acf7564d376d6212435e) |
-| 9 | 12.10 | spleis | Id-en i `Godkjenningsbehov` | [`b487c18`](https://github.com/navikt/helse-spleis/commit/b487c184c164dd66b70a6474117f39ebaf311bc3) |
+| 1 | 12.–18.08 | spleis | Vilkårsprøving som modul i Spleis, deretter skilt ut | [`f2fecef`](https://github.com/navikt/sp-spleis/commit/f2fecef69576ca7cf5376af61ca6af4754ec05af), [`a3fbbbd`](https://github.com/navikt/sp-spleis/commit/a3fbbbd01c6d0d8719b4535aa7087ec02a635a76) |
+| 1 | 18.08 | sp-vilkarsproving | Nytt repo med kode kopiert fra Spleis | [`ca09b71`](https://github.com/navikt/sp-vilkarsproving/commit/ca09b717cf7d2fefb64b2f9d2f048547f913b51f) |
+| 2 | 19.08 | spleis | Migrering V345 lages, men kobles ikke inn | [`9eb7b5b`](https://github.com/navikt/sp-spleis/commit/9eb7b5b5bac131806ad265229693463677ae42af) |
+| 2 | 20.08 | spleis | V345 kobles inn sammen med id på nye grunnlag | [`ba7997e`](https://github.com/navikt/sp-spleis/commit/ba7997eed67ee12f8430c929d8c50d9f14a20891) |
+| 3 | 20.08 | spleis | Id-en i Spanner og GraphQL, API for opptjeningsvurderinger | [`0bbd37f`](https://github.com/navikt/sp-spleis/commit/0bbd37fe802171e0a5f68238a1eddc25984aae2a), [`471e637`](https://github.com/navikt/sp-spleis/commit/471e6376658781b9f50f75e41bb743468c156db5), [`ce26986`](https://github.com/navikt/sp-spleis/commit/ce26986e8367afa916ac47cc80d706a084c40c41) |
+| 2 | 20.08 | spleis | Overstyring av arbeidsforhold gir ny id | [`41c5dbe`](https://github.com/navikt/sp-spleis/commit/41c5dbe433f0a56b128df1713ee3b994e051c455), [`a220fa8`](https://github.com/navikt/sp-spleis/commit/a220fa82ba1b768842a0b6558e03e8c0370bfce8) |
+| 2 | 21.08 | spleis | V346 skriver id-ene på nytt | [`ae4f266`](https://github.com/navikt/sp-spleis/commit/ae4f266afc73f55e3a77ee81f0d3ee89dc3698ca) |
+| 3 | 21.08 | spleis | API-et håndterer selvstendig | [`7234c73`](https://github.com/navikt/sp-spleis/commit/7234c73d5fe89cb7b96cd565f4d3cd2fe0d06b75) |
+| 4 | 21.–24.08 | spleis | `EndretVurderingPåSkjæringstidspunkt` og river for `endret_opptjeningsvurdering` | [`d1effe9`](https://github.com/navikt/sp-spleis/commit/d1effe9b1e2bd40b93b888a9af499d43f01921fa), [`ae050bc`](https://github.com/navikt/sp-spleis/commit/ae050bc6efa53c87e8215b4bc9001abd86e714ab) |
+| 5 | 24.08 | sp-vilkarsproving | Spør Spleis-API-et når id-en er ukjent | [`1646375`](https://github.com/navikt/sp-vilkarsproving/commit/1646375c7c330325a617f2b49ae437b471846204) |
+| 6 | 26.08 | spleis | `OpptjeningsvurderingResultat` bak toggle i dev | [`4a93e5e`](https://github.com/navikt/sp-spleis/commit/4a93e5e89fc4577383d437ac28a2bbd47dceef89) |
+| 3 | 26.08 | spleis | Id-en i GraphQL også for Infotrygd-grunnlag | [`26a0148`](https://github.com/navikt/sp-spleis/commit/26a014896a49cd2acecb4afa8b90cd32c92965f5) |
+| 5 | 27.08 | sp-vilkarsproving | Deploy til prod | [`b2d522d`](https://github.com/navikt/sp-vilkarsproving/commit/b2d522d8420292b625289c1afbbb931ad2592665) |
+| 6 | 27.08 | spleis | `OpptjeningsvurderingResultat` i prod, toggle og reserveløsning fjernet | [`4e6d1ab`](https://github.com/navikt/sp-spleis/commit/4e6d1ab6ac4ee2f78003484ac2ac84fd7ef4f9ab), [`b969787`](https://github.com/navikt/sp-spleis/commit/b96978799eb100d22aec33202e544fd0036ce3ad) |
+| 7 | 27.08 | spleis | `Opptjeningsvurdering`-behov bak toggle i dev | [`d8558c8`](https://github.com/navikt/sp-spleis/commit/d8558c8dc7fdf4a16ccb5a703a975cbf652e508e) |
+| 3 | 28.09 | spleis | `opprettet` på vurderingene i API-et | [`d99ba29`](https://github.com/navikt/sp-spleis/commit/d99ba29dbf96d9f50439e1f00fc99b416edd99eb) |
+| 7 | 01.10 | spleis | `Opptjeningsvurdering`-behov i prod | [`7f0a89f`](https://github.com/navikt/sp-spleis/commit/7f0a89fd90049609bd4944cdc47b707f059b8f50) |
+| 7 | 01.10 | sp-vilkarsproving | Sammenligner egen vurdering med Spleis sin | [`a0329a9`](https://github.com/navikt/sp-vilkarsproving/commit/a0329a91d199f415cbe3bf03f7b28a972853cdc9) |
+| 8 | 05.10 | sp-vilkarsproving | Migrering av historikk ved oppslag og `person_avstemming` i dev | [`dc66b08`](https://github.com/navikt/sp-vilkarsproving/commit/dc66b08933a38c9702664b1d2c40448c72abae3f), [`82bd9f4`](https://github.com/navikt/sp-vilkarsproving/commit/82bd9f48c9b22cfe3193d2842f155c0fdac2230a) |
+| 7 | 08.10 | sp-vilkarsproving | Sammenligning fjernet etter en uke uten avvik | [`f30c7a5`](https://github.com/navikt/sp-vilkarsproving/commit/f30c7a5c89fe66ce008bcc54c415fb4892d0acf8) |
+| 8 | 08.–11.10 | sp-vilkarsproving | `person_avstemming` i prod, skrudd av og på igjen | [`72fa081`](https://github.com/navikt/sp-vilkarsproving/commit/72fa081d5887378055ad0cbaf9503a519353ab3a), [`bbc5e78`](https://github.com/navikt/sp-vilkarsproving/commit/bbc5e78bbd4d2966ebd15d2b3e1e0d304492a08c), [`755c51a`](https://github.com/navikt/sp-vilkarsproving/commit/755c51a371001f137263acf7564d376d6212435e) |
+| 9 | 12.10 | spleis | Id-en i `Godkjenningsbehov` | [`b487c18`](https://github.com/navikt/sp-spleis/commit/b487c184c164dd66b70a6474117f39ebaf311bc3) |
 
 ## Steg 1: Bygg den nye appen
 
 **Hva:** sp-vilkarsproving ble laget som egen app og deployet i dev. Den svarer på behovet som lager en vurdering, og behovet som returnerer resultatet for en id.
 
-Først prøvde vi en annen vei. Vi skrev domenekoden og riverne som en egen Gradle-modul i spleis-repoet (`sykepenger-vilkarsproving`), og kjørte den som en del av Spleis. Etter under en uke skilte vi modulen ut som eget repo og egen app ([`a3fbbbd`](https://github.com/navikt/helse-spleis/commit/a3fbbbd01c6d0d8719b4535aa7087ec02a635a76), [`ca09b71`](https://github.com/navikt/helse-sp-vilkarsproving/commit/ca09b717cf7d2fefb64b2f9d2f048547f913b51f)).
+Først prøvde vi en annen vei. Vi skrev domenekoden og riverne som en egen Gradle-modul i spleis-repoet (`sykepenger-vilkarsproving`), og kjørte den som en del av Spleis. Etter under en uke skilte vi modulen ut som eget repo og egen app ([`a3fbbbd`](https://github.com/navikt/sp-spleis/commit/a3fbbbd01c6d0d8719b4535aa7087ec02a635a76), [`ca09b71`](https://github.com/navikt/sp-vilkarsproving/commit/ca09b717cf7d2fefb64b2f9d2f048547f913b51f)).
 
-Én idé fra denne fasen ble med videre: Den nye appen lagrer ikke behovet fra Spleis. Den legger det opprinnelige behovet ved sitt eget utgående behov og svarer på det når løsningen kommer tilbake ([`3bfbd06`](https://github.com/navikt/helse-spleis/commit/3bfbd0612f)). sp-medlemskap gjør det samme med `opprinneligBehov`.
+Én idé fra denne fasen ble med videre: Den nye appen lagrer ikke behovet fra Spleis. Den legger det opprinnelige behovet ved sitt eget utgående behov og svarer på det når løsningen kommer tilbake ([`3bfbd06`](https://github.com/navikt/sp-spleis/commit/3bfbd0612f)). sp-medlemskap gjør det samme med `opprinneligBehov`.
 
 ## Steg 2: Id på alle vilkårsgrunnlag
 
@@ -66,7 +66,7 @@ Først prøvde vi en annen vei. Vi skrev domenekoden og riverne som en egen Grad
 
 Migreringen lager id-en ut fra `vilkårsgrunnlagId`:
 
-`sykepenger-serde/src/main/kotlin/no/nav/helse/serde/migration/V345LeggeTilOpptjeningsvurderingId.kt` ([`9eb7b5b`](https://github.com/navikt/helse-spleis/commit/9eb7b5b5bac131806ad265229693463677ae42af))
+`sykepenger-serde/src/main/kotlin/no/nav/helse/serde/migration/V345LeggeTilOpptjeningsvurderingId.kt` ([`9eb7b5b`](https://github.com/navikt/sp-spleis/commit/9eb7b5b5bac131806ad265229693463677ae42af))
 
 ```diff
 +internal class V345LeggeTilOpptjeningsvurderingId : JsonMigration(version = 345) {
@@ -87,7 +87,7 @@ Migreringen lager id-en ut fra `vilkårsgrunnlagId`:
 
 Nye grunnlag får tilfeldig id, og feltet blir påkrevd i modellen:
 
-`sykepenger-model/.../hendelser/Vilkårsgrunnlag.kt` og `sykepenger-model/.../person/VilkårsgrunnlagHistorikk.kt` ([`ba7997e`](https://github.com/navikt/helse-spleis/commit/ba7997eed67ee12f8430c929d8c50d9f14a20891))
+`sykepenger-model/.../hendelser/Vilkårsgrunnlag.kt` og `sykepenger-model/.../person/VilkårsgrunnlagHistorikk.kt` ([`ba7997e`](https://github.com/navikt/sp-spleis/commit/ba7997eed67ee12f8430c929d8c50d9f14a20891))
 
 ```diff
              vilkårsgrunnlagId = UUID.randomUUID(),
@@ -109,7 +109,7 @@ Nye grunnlag får tilfeldig id, og feltet blir påkrevd i modellen:
 
 Overstyring av arbeidsforhold kan endre opptjeningen, og må derfor gi ny id. Dette ble oppdaget med en feilende test etter at V345 var i prod:
 
-`sykepenger-model/.../person/VilkårsgrunnlagHistorikk.kt` ([`a220fa8`](https://github.com/navikt/helse-spleis/commit/a220fa82ba1b768842a0b6558e03e8c0370bfce8))
+`sykepenger-model/.../person/VilkårsgrunnlagHistorikk.kt` ([`a220fa8`](https://github.com/navikt/sp-spleis/commit/a220fa82ba1b768842a0b6558e03e8c0370bfce8))
 
 ```diff
              opptjening = hendelse.overstyr(opptjening!!).also {
@@ -122,7 +122,7 @@ Overstyring av arbeidsforhold kan endre opptjeningen, og må derfor gi ny id. De
 +                opptjeningsvurderingId = nyOpptjeningsvurderingId ?: opptjeningsvurderingId,
 ```
 
-Feilen ble rettet ved å kjøre den samme deterministiske migreringen på nytt som V346 ([`ae4f266`](https://github.com/navikt/helse-spleis/commit/ae4f266afc73f55e3a77ee81f0d3ee89dc3698ca)):
+Feilen ble rettet ved å kjøre den samme deterministiske migreringen på nytt som V346 ([`ae4f266`](https://github.com/navikt/sp-spleis/commit/ae4f266afc73f55e3a77ee81f0d3ee89dc3698ca)):
 
 ```diff
 +internal class V346OverskrivOpptjeningsvurderingId : JsonMigration(version = 346) {
@@ -133,7 +133,7 @@ Feilen ble rettet ved å kjøre den samme deterministiske migreringen på nytt s
 
 **Hvorfor tilfeldig id på nye grunnlag:** Nye grunnlag opprettes i Spleis og lagres med en gang. Id-en ligger da fast i databasen før noen leser den.
 
-**Koble på migreringen og innfør tilfeldig id på nye grunnlag i samme commit og samme deploy.** Slik ble det gjort for opptjening. Migreringsklassen ble skrevet først ([`9eb7b5b`](https://github.com/navikt/helse-spleis/commit/9eb7b5b5bac131806ad265229693463677ae42af)), men den ble ikke registrert i `SerialisertPerson` før [`ba7997e`](https://github.com/navikt/helse-spleis/commit/ba7997eed67ee12f8430c929d8c50d9f14a20891). Den commiten la også til tilfeldig id på nye grunnlag og gjorde feltet påkrevd i modellen. Begge rekkefølgene går galt:
+**Koble på migreringen og innfør tilfeldig id på nye grunnlag i samme commit og samme deploy.** Slik ble det gjort for opptjening. Migreringsklassen ble skrevet først ([`9eb7b5b`](https://github.com/navikt/sp-spleis/commit/9eb7b5b5bac131806ad265229693463677ae42af)), men den ble ikke registrert i `SerialisertPerson` før [`ba7997e`](https://github.com/navikt/sp-spleis/commit/ba7997eed67ee12f8430c929d8c50d9f14a20891). Den commiten la også til tilfeldig id på nye grunnlag og gjorde feltet påkrevd i modellen. Begge rekkefølgene går galt:
 
 - **Migreringen først:** Personer som blir lagret, har skjemaversjon 345. Et grunnlag som opprettes etter det, får ingen id, og migreringen kjører aldri igjen for den personen. Grunnlaget står uten id for alltid, eller til du lager en ny migrering.
 - **Tilfeldig id først:** Modellen krever id-en, men gamle grunnlag i databasen har den ikke. Spleis og spleis-api klarer ikke å lese personen før migreringen er på plass. Gjør du feltet valgfritt for å komme rundt det, overskriver migreringen de tilfeldige id-ene senere. Det er bare greit så lenge ingen har brukt dem.
@@ -146,9 +146,9 @@ Det er greit å skrive migreringsklassen og testen på forhånd, så lenge den i
 
 ## Steg 3: Eksponer id-en og den gamle vurderingen
 
-**Hva:** Id-en ble lagt i Spanner-DTO ([`0bbd37f`](https://github.com/navikt/helse-spleis/commit/0bbd37fe802171e0a5f68238a1eddc25984aae2a)) og i Speil-responsen ([`471e637`](https://github.com/navikt/helse-spleis/commit/471e6376658781b9f50f75e41bb743468c156db5), [`26a0148`](https://github.com/navikt/helse-spleis/commit/26a014896a49cd2acecb4afa8b90cd32c92965f5)). spleis-api fikk et endepunkt som returnerer Spleis sin egen vurdering for hver id hos en person.
+**Hva:** Id-en ble lagt i Spanner-DTO ([`0bbd37f`](https://github.com/navikt/sp-spleis/commit/0bbd37fe802171e0a5f68238a1eddc25984aae2a)) og i Speil-responsen ([`471e637`](https://github.com/navikt/sp-spleis/commit/471e6376658781b9f50f75e41bb743468c156db5), [`26a0148`](https://github.com/navikt/sp-spleis/commit/26a014896a49cd2acecb4afa8b90cd32c92965f5)). spleis-api fikk et endepunkt som returnerer Spleis sin egen vurdering for hver id hos en person.
 
-`sykepenger-api/src/main/kotlin/no/nav/helse/spleis/opptjening/OpptjeningApi.kt` ([`ce26986`](https://github.com/navikt/helse-spleis/commit/ce26986e8367afa916ac47cc80d706a084c40c41))
+`sykepenger-api/src/main/kotlin/no/nav/helse/spleis/opptjening/OpptjeningApi.kt` ([`ce26986`](https://github.com/navikt/sp-spleis/commit/ce26986e8367afa916ac47cc80d706a084c40c41))
 
 ```diff
 +internal fun Application.opptjeningApi(personDao: PersonDao) {
@@ -168,7 +168,7 @@ Det er greit å skrive migreringsklassen og testen på forhånd, så lenge den i
 
 Legg merke til `tilPersonDto()`. Det er her migreringen kjøres i minnet, og derfor må id-en fra steg 2 være deterministisk.
 
-Selvstendige har ikke `opptjening` på grunnlaget, så API-et feilet for dem helt til det fikk egen type ([`7234c73`](https://github.com/navikt/helse-spleis/commit/7234c73d5fe89cb7b96cd565f4d3cd2fe0d06b75)):
+Selvstendige har ikke `opptjening` på grunnlaget, så API-et feilet for dem helt til det fikk egen type ([`7234c73`](https://github.com/navikt/sp-spleis/commit/7234c73d5fe89cb7b96cd565f4d3cd2fe0d06b75)):
 
 ```diff
 -                val arbeidstakerOpptjening = vilkårsgrunnlag.opptjening ?: error("TODO: Bør fikse at opptjening ikke er nullable for Spleis, det er de aldri i praksis")
@@ -181,7 +181,7 @@ Selvstendige har ikke `opptjening` på grunnlaget, så API-et feilet for dem hel
 +                    put("oppfylt", arbeidstakerOpptjening.erOppfylt)
 ```
 
-Senere fikk API-et et beste anslag på `opprettet`. Det er tidspunktet for historikkinnslaget der id-en først dukker opp ([`d99ba29`](https://github.com/navikt/helse-spleis/commit/d99ba29dbf96d9f50439e1f00fc99b416edd99eb)). sp-vilkarsproving bruker det som `vurdertTidspunkt` når vurderingen migreres.
+Senere fikk API-et et beste anslag på `opprettet`. Det er tidspunktet for historikkinnslaget der id-en først dukker opp ([`d99ba29`](https://github.com/navikt/sp-spleis/commit/d99ba29dbf96d9f50439e1f00fc99b416edd99eb)). sp-vilkarsproving bruker det som `vurdertTidspunkt` når vurderingen migreres.
 
 **Hvorfor:** Den nye appen må kunne svare på en id den ikke har sett før. Endepunktet er reserveløsningen den bruker i steg 5, og kilden for migreringen i steg 8. API-et må dekke alle typer grunnlag (arbeidstaker, selvstendig og Infotrygd), ellers feiler oppslaget for noen personer.
 
@@ -189,7 +189,7 @@ Senere fikk API-et et beste anslag på `opprettet`. Det er tidspunktet for histo
 
 **Hva:** Spleis fikk hendelsen `EndretVurderingPåSkjæringstidspunkt`. Den kopierer vilkårsgrunnlaget med den nye id-en og starter revurdering. En felles river lytter på `endret_forsikringsvurdering` og `endret_opptjeningsvurdering`.
 
-`sykepenger-model/.../person/VilkårsgrunnlagHistorikk.kt` og `Person.kt` ([`d1effe9`](https://github.com/navikt/helse-spleis/commit/d1effe9b1e2bd40b93b888a9af499d43f01921fa))
+`sykepenger-model/.../person/VilkårsgrunnlagHistorikk.kt` og `Person.kt` ([`d1effe9`](https://github.com/navikt/sp-spleis/commit/d1effe9b1e2bd40b93b888a9af499d43f01921fa))
 
 ```diff
 +        internal fun håndterEndretVurdering(hendelse: EndretVurderingPåSkjæringstidspunkt, aktivitetslogg: IAktivitetslogg): Grunnlagsdata? {
@@ -217,7 +217,7 @@ Senere fikk API-et et beste anslag på `opprettet`. Det er tidspunktet for histo
 +    }
 ```
 
-`sykepenger-mediators/.../meldinger/EndretVurderingPåSkjæringstidspunktRiver.kt` ([`ae050bc`](https://github.com/navikt/helse-spleis/commit/ae050bc6efa53c87e8215b4bc9001abd86e714ab))
+`sykepenger-mediators/.../meldinger/EndretVurderingPåSkjæringstidspunktRiver.kt` ([`ae050bc`](https://github.com/navikt/sp-spleis/commit/ae050bc6efa53c87e8215b4bc9001abd86e714ab))
 
 ```diff
 +    private val vurderinger = setOf(
@@ -255,7 +255,7 @@ Utsetter du steg 4, må publiseringen av endrede vurderinger være skrudd av i p
 
 **Hva:** Når sp-vilkarsproving får spørsmål om en id den ikke har lagret, henter den svaret fra Spleis-API-et i steg 3. Appen ble så deployet i prod.
 
-`sp-vilkarsproving/.../infra/kafka/OpptjeningsvurderingResultatRiver.kt` ([`1646375`](https://github.com/navikt/helse-sp-vilkarsproving/commit/1646375c7c330325a617f2b49ae437b471846204))
+`sp-vilkarsproving/.../infra/kafka/OpptjeningsvurderingResultatRiver.kt` ([`1646375`](https://github.com/navikt/sp-vilkarsproving/commit/1646375c7c330325a617f2b49ae437b471846204))
 
 ```diff
 +        val vilkårsvurdering =
@@ -270,7 +270,7 @@ Utsetter du steg 4, må publiseringen av endrede vurderinger være skrudd av i p
 +                ).find { it.opptjeningsvurderingId == vurderingId }
 ```
 
-Appen ble deployet i prod 27.08 ([`b2d522d`](https://github.com/navikt/helse-sp-vilkarsproving/commit/b2d522d8420292b625289c1afbbb931ad2592665)).
+Appen ble deployet i prod 27.08 ([`b2d522d`](https://github.com/navikt/sp-vilkarsproving/commit/b2d522d8420292b625289c1afbbb931ad2592665)).
 
 **Hvorfor:** Alle grunnlag som fantes før steg 7, har id fra migreringen i steg 2, og den nye appen har ikke sett dem. Uten reserveløsningen får behovet i steg 6 ikke svar for disse grunnlagene, og Spleis stopper.
 
@@ -282,7 +282,7 @@ Appen ble deployet i prod 27.08 ([`b2d522d`](https://github.com/navikt/helse-sp-
 
 Spleis sendte behovet behovet bak en toggle, med Spleis sin egen vurdering som reserveløsning:
 
-`sykepenger-mediators/.../utboks/EventBusOversetter.kt` og `sykepenger-model/.../person/Vedtaksperiode.kt` ([`4a93e5e`](https://github.com/navikt/helse-spleis/commit/4a93e5e89fc4577383d437ac28a2bbd47dceef89))
+`sykepenger-mediators/.../utboks/EventBusOversetter.kt` og `sykepenger-model/.../person/Vedtaksperiode.kt` ([`4a93e5e`](https://github.com/navikt/sp-spleis/commit/4a93e5e89fc4577383d437ac28a2bbd47dceef89))
 
 ```diff
 +            if (Toggle.OpptjeningsResultatBehov.enabled) {
@@ -299,7 +299,7 @@ Spleis sendte behovet behovet bak en toggle, med Spleis sin egen vurdering som r
 +        val harOpptjening = ytelser.opptjeningsvurderingResultatOk ?: harOpptjening(grunnlagsdata)
 ```
 
-Dagen etter ble togglen skrudd på i prod ([`4e6d1ab`](https://github.com/navikt/helse-spleis/commit/4e6d1ab6ac4ee2f78003484ac2ac84fd7ef4f9ab)), og samme dag ble både togglen og reserveløsningen fjernet ([`b969787`](https://github.com/navikt/helse-spleis/commit/b96978799eb100d22aec33202e544fd0036ce3ad)):
+Dagen etter ble togglen skrudd på i prod ([`4e6d1ab`](https://github.com/navikt/sp-spleis/commit/4e6d1ab6ac4ee2f78003484ac2ac84fd7ef4f9ab)), og samme dag ble både togglen og reserveløsningen fjernet ([`b969787`](https://github.com/navikt/sp-spleis/commit/b96978799eb100d22aec33202e544fd0036ce3ad)):
 
 ```diff
 -    private fun harOpptjening(grunnlagsdata: VilkårsgrunnlagHistorikk.VilkårsgrunnlagElement): Boolean {
@@ -343,7 +343,7 @@ Opptjening hadde ikke dette steget. Speil begynte å lese fra sp-vilkarsproving 
 
 **Hva:** Ved vilkårsprøving sender Spleis behovet `Opptjeningsvurdering` med skjæringstidspunkt og arbeidssituasjon. sp-vilkarsproving vurderer, lagrer vurderingen og svarer med id-en. Spleis lagrer id-en på det nye vilkårsgrunnlaget.
 
-`sykepenger-mediators/.../utboks/EventBusOversetter.kt`, `VilkårsgrunnlagMessage.kt` og `sykepenger-model/.../hendelser/Vilkårsgrunnlag.kt` ([`d8558c8`](https://github.com/navikt/helse-spleis/commit/d8558c8dc7fdf4a16ccb5a703a975cbf652e508e))
+`sykepenger-mediators/.../utboks/EventBusOversetter.kt`, `VilkårsgrunnlagMessage.kt` og `sykepenger-model/.../hendelser/Vilkårsgrunnlag.kt` ([`d8558c8`](https://github.com/navikt/sp-spleis/commit/d8558c8dc7fdf4a16ccb5a703a975cbf652e508e))
 
 ```diff
 +            if (Toggle.OpptjeningsvurderingBehov.enabled) {
@@ -370,7 +370,7 @@ Opptjening hadde ikke dette steget. Speil begynte å lese fra sp-vilkarsproving 
 +            opptjeningsvurderingId = opptjeningsvurderingId ?: UUID.randomUUID(), // TODO: fjern random når vi alltid får
 ```
 
-Togglen var på i dev i over en måned før den ble skrudd på i prod og fjernet ([`7f0a89f`](https://github.com/navikt/helse-spleis/commit/7f0a89fd90049609bd4944cdc47b707f059b8f50)):
+Togglen var på i dev i over en måned før den ble skrudd på i prod og fjernet ([`7f0a89f`](https://github.com/navikt/sp-spleis/commit/7f0a89fd90049609bd4944cdc47b707f059b8f50)):
 
 ```diff
 -            if (Toggle.OpptjeningsvurderingBehov.enabled) {
@@ -379,7 +379,7 @@ Togglen var på i dev i over en måned før den ble skrudd på i prod og fjernet
 +                Behov.Behovstype.Opptjeningsvurdering, mapOf(
 ```
 
-Samme dag begynte sp-vilkarsproving å sammenligne sin egen vurdering med Spleis sin. Ved avvik logget appen en feil og brukte svaret fra Spleis ([`a0329a9`](https://github.com/navikt/helse-sp-vilkarsproving/commit/a0329a91d199f415cbe3bf03f7b28a972853cdc9)):
+Samme dag begynte sp-vilkarsproving å sammenligne sin egen vurdering med Spleis sin. Ved avvik logget appen en feil og brukte svaret fra Spleis ([`a0329a9`](https://github.com/navikt/sp-vilkarsproving/commit/a0329a91d199f415cbe3bf03f7b28a972853cdc9)):
 
 ```diff
 -                val utfall =
@@ -401,13 +401,13 @@ Samme dag begynte sp-vilkarsproving å sammenligne sin egen vurdering med Spleis
 +                }
 ```
 
-Sammenligningen ble fjernet 08.10 med meldingen «Har kjørt i prod en uke uten at vi fant noen diff» ([`f30c7a5`](https://github.com/navikt/helse-sp-vilkarsproving/commit/f30c7a5c89fe66ce008bcc54c415fb4892d0acf8)).
+Sammenligningen ble fjernet 08.10 med meldingen «Har kjørt i prod en uke uten at vi fant noen diff» ([`f30c7a5`](https://github.com/navikt/sp-vilkarsproving/commit/f30c7a5c89fe66ce008bcc54c415fb4892d0acf8)).
 
 **Hvorfor:** Først her bytter vi hvem som eier vurderingen, og bare for nye grunnlag. Gamle grunnlag har fortsatt id fra steg 2 og svar fra Spleis-API-et. Sammenligningen var mulig fordi Spleis fortsatt regnet ut opptjening selv. I sammenligningsuka vant Spleis ved uenighet, så byttet kunne ikke endre utfallet i en sak før vi visste at vurderingene var like.
 
 ## Steg 8: Migrer historikken
 
-**Hva:** sp-vilkarsproving henter alle vurderingene til en person fra Spleis-API-et og lagrer dem som `OVERFOERT_FRA_SPLEIS` eller `OVERFOERT_FRA_INFOTRYGD`. Det skjer når Speil slår opp personen ([`dc66b08`](https://github.com/navikt/helse-sp-vilkarsproving/commit/dc66b08933a38c9702664b1d2c40448c72abae3f)) og når `person_avstemming` kommer på rapiden. Avstemmingen ble først slått på i dev ([`82bd9f4`](https://github.com/navikt/helse-sp-vilkarsproving/commit/82bd9f48c9b22cfe3193d2842f155c0fdac2230a)):
+**Hva:** sp-vilkarsproving henter alle vurderingene til en person fra Spleis-API-et og lagrer dem som `OVERFOERT_FRA_SPLEIS` eller `OVERFOERT_FRA_INFOTRYGD`. Det skjer når Speil slår opp personen ([`dc66b08`](https://github.com/navikt/sp-vilkarsproving/commit/dc66b08933a38c9702664b1d2c40448c72abae3f)) og når `person_avstemming` kommer på rapiden. Avstemmingen ble først slått på i dev ([`82bd9f4`](https://github.com/navikt/sp-vilkarsproving/commit/82bd9f48c9b22cfe3193d2842f155c0fdac2230a)):
 
 ```diff
 -           /* PersonAvstemmingRiver(
@@ -426,7 +426,7 @@ Sammenligningen ble fjernet 08.10 med meldingen «Har kjørt i prod en uke uten 
 +            }
 ```
 
-Så i prod ([`72fa081`](https://github.com/navikt/helse-sp-vilkarsproving/commit/72fa081d5887378055ad0cbaf9503a519353ab3a)). Den ble skrudd av dagen etter og på igjen 11.10, og antall replikaer ble økt ([`c208306`](https://github.com/navikt/helse-sp-vilkarsproving/commit/c208306)).
+Så i prod ([`72fa081`](https://github.com/navikt/sp-vilkarsproving/commit/72fa081d5887378055ad0cbaf9503a519353ab3a)). Den ble skrudd av dagen etter og på igjen 11.10, og antall replikaer ble økt ([`c208306`](https://github.com/navikt/sp-vilkarsproving/commit/c208306)).
 
 ```diff
 -            if (!erProdGcp()) {
@@ -440,7 +440,7 @@ Så i prod ([`72fa081`](https://github.com/navikt/helse-sp-vilkarsproving/commit
 
 ## Steg 9: Id-en i godkjenningsbehovet
 
-**Hva:** `opptjeningsvurderingId` ble lagt i `Godkjenningsbehov` ([`b487c18`](https://github.com/navikt/helse-spleis/commit/b487c184c164dd66b70a6474117f39ebaf311bc3)).
+**Hva:** `opptjeningsvurderingId` ble lagt i `Godkjenningsbehov` ([`b487c18`](https://github.com/navikt/sp-spleis/commit/b487c184c164dd66b70a6474117f39ebaf311bc3)).
 
 `sykepenger-model/.../person/builders/UtkastTilVedtakBuilder.kt` og `sykepenger-mediators/.../utboks/EventBusOversetter.kt`
 
@@ -538,7 +538,7 @@ Status for hvert steg:
 | Steg | Status |
 |---|---|
 | 1. Bygg den nye appen | Gjort. I prod |
-| 2. Id på alle vilkårsgrunnlag | Gjort ([`e19958c`](https://github.com/navikt/helse-spleis/commit/e19958c02c)) |
+| 2. Id på alle vilkårsgrunnlag | Gjort ([`e19958c`](https://github.com/navikt/sp-spleis/commit/e19958c02c)) |
 | 3. Eksponer id-en og den gamle vurderingen | Endepunktet og id-en i Speil er i prod. Spanner gjenstår |
 | 4. Kanal for endrede vurderinger | I prod i Spleis. Bytter bare id-en, ikke `medlemskapstatus` |
 | 5. Reserveløsningen i den nye appen | I prod |
@@ -546,7 +546,7 @@ Status for hvert steg:
 | 6b. Vis den nye appen i Speil uten å migrere | Gjort. Den nye visningen er standard i Speil siden 12.11, og togglen er fjernet |
 | 7. Den nye appen gjør vurderingen | I prod siden 13.11. Overstyring er på i prod siden 26.11. Reserveverdien `UUID.randomUUID()` i `Vilkårsgrunnlag.kt` er ikke fjernet |
 | 8. Migrer historikken | I prod. `MIGRER_VED_OPPSLAG` siden 16.11 og `PersonAvstemmingRiver` siden 18.11. Gjenbruk av overførte vurderinger er ikke avklart |
-| 9. Id-en i godkjenningsbehovet | Gjort ([`22aa079`](https://github.com/navikt/helse-spleis/commit/22aa079509)) |
+| 9. Id-en i godkjenningsbehovet | Gjort ([`22aa079`](https://github.com/navikt/sp-spleis/commit/22aa079509)) |
 | 10. Rydd opp | Ikke startet |
 
 ### 1. Bygg den nye appen
@@ -563,7 +563,7 @@ Dette er stort sett gjort. sp-medlemskap svarer på `Medlemskapsvurdering` og `M
 
 Id-en i migreringen må være deterministisk fordi spleis-api bare kan lese og kjører migreringen i minnet ved hvert oppslag. Se [steg 2](#steg-2-id-på-alle-vilkårsgrunnlag).
 
-Steget er gjort i [`e19958c`](https://github.com/navikt/helse-spleis/commit/e19958c02c). Testene ligger i `sykepenger-model/.../spleis/e2e/MedlemskapsvurderingIdTest.kt`.
+Steget er gjort i [`e19958c`](https://github.com/navikt/sp-spleis/commit/e19958c02c). Testene ligger i `sykepenger-model/.../spleis/e2e/MedlemskapsvurderingIdTest.kt`.
 
 #### Hvorfor medlemskap ikke får samme feil som V345
 
@@ -587,7 +587,7 @@ Ny id i `kopierMed` blir først aktuelt i [steg 4](#4-kanal-for-endrede-vurderin
 ### 3. Eksponer id-en og den gamle vurderingen
 
 - Legg id-en i Spanner-DTO og i Speil-responsen.
-- Lag `POST /api/medlemskapsvurderinger` i spleis-api med kontrakten sp-medlemskap venter: `{ medlemskapsvurderinger: [{ medlemskapsvurderingId, opprettet, skjæringstidspunkt, kilde: SPLEIS|INFOTRYGD, medlemskapstatus?: JA|NEI|VET_IKKE|UAVKLART_MED_BRUKERSPORSMAAL }] }`. Bruk logikken for `opprettet` fra [`d99ba29`](https://github.com/navikt/helse-spleis/commit/d99ba29dbf96d9f50439e1f00fc99b416edd99eb).
+- Lag `POST /api/medlemskapsvurderinger` i spleis-api med kontrakten sp-medlemskap venter: `{ medlemskapsvurderinger: [{ medlemskapsvurderingId, opprettet, skjæringstidspunkt, kilde: SPLEIS|INFOTRYGD, medlemskapstatus?: JA|NEI|VET_IKKE|UAVKLART_MED_BRUKERSPORSMAAL }] }`. Bruk logikken for `opprettet` fra [`d99ba29`](https://github.com/navikt/sp-spleis/commit/d99ba29dbf96d9f50439e1f00fc99b416edd99eb).
 - Gi sp-medlemskap tilgang inn til spleis-api i `.nais/spleis-api.yaml`.
 
 Endepunktet og tilgangen er laget i `sykepenger-api/.../spleis/medlemskap/MedlemskapApi.kt`, med tester i `MedlemskapsvurderingApiTest` og `MedlemskapsvurderingerTest`. Speil får `medlemskapsvurderingId` på vilkårsgrunnlaget gjennom Spesialist. Spanner gjenstår.
@@ -623,7 +623,7 @@ Behovet heter `MedlemskapsvurderingResultat` og sendes ved beregning, bak toggle
 
 Etter dette steget kan Spleis ikke beregne uten svar fra sp-medlemskap.
 
-Behovet, lesingen av svaret og reserveløsningen ble laget bak togglen `MEDLEMSKAPSVURDERINGRESULTATBEHOV`. Togglen ble skrudd på i prod 04.11 ([`59a0e4a`](https://github.com/navikt/helse-spleis/commit/59a0e4a2b8)) og fjernet fra koden 05.11 ([`684512f`](https://github.com/navikt/helse-spleis/commit/684512f418)). Reserveløsningen er ikke fjernet: Mangler svaret, bruker `Vedtaksperiode.medlemskapstatus` fortsatt statusen på grunnlaget. Når svaret er ulikt statusen på grunnlaget, skriver Spleis en info-melding i aktivitetsloggen. Den kommer ikke i Team Logs, bare på rapiden som `aktivitetslogg_ny_aktivitet`. Testene ligger i `MedlemskapE2E`, `YtelserRiverMappingTest` og `BehovkontraktTest`.
+Behovet, lesingen av svaret og reserveløsningen ble laget bak togglen `MEDLEMSKAPSVURDERINGRESULTATBEHOV`. Togglen ble skrudd på i prod 04.11 ([`59a0e4a`](https://github.com/navikt/sp-spleis/commit/59a0e4a2b8)) og fjernet fra koden 05.11 ([`684512f`](https://github.com/navikt/sp-spleis/commit/684512f418)). Reserveløsningen er ikke fjernet: Mangler svaret, bruker `Vedtaksperiode.medlemskapstatus` fortsatt statusen på grunnlaget. Når svaret er ulikt statusen på grunnlaget, skriver Spleis en info-melding i aktivitetsloggen. Den kommer ikke i Team Logs, bare på rapiden som `aktivitetslogg_ny_aktivitet`. Testene ligger i `MedlemskapE2E`, `YtelserRiverMappingTest` og `BehovkontraktTest`.
 
 Varslene ble flyttet bak den samme togglen. `ok` er ikke nok til å velge varsel, så Spleis leser hele `svar`. Nå som togglen er fjernet, gir vilkårsprøvingen ingen medlemskapsvarsler. Beregningen gir `RV_MV_2` ved `NEI` og `RV_MV_1` ved `UAVKLART_MED_BRUKERSPORSMAAL`, ut fra svaret fra sp-medlemskap. Mangler svaret, brukes statusen på grunnlaget.
 
@@ -646,8 +646,8 @@ I Speil:
 - Togglen «Ny medlemskapsvisning» fantes i toggle-menyen også i prod. Menyen vises bare for utviklere, og i prod ble togglen nullstilt når siden ble lastet på nytt. Togglen er fjernet nå (se under).
 - Knappen «Vurder vilkår» var styrt av `useKanOverstyreMedlemskap`, som bare var sann i dev. 26.11 ble hooken fjernet, og knappen vises nå i prod for alle saksbehandlere, ikke bare coach, fagkoordinator og supersaksbehandler. Knappen vises bare når vurderingen er `UAVKLART_MED_BRUKERSPORSMAAL` eller allerede er vurdert manuelt, og ikke for vurderinger overført fra Infotrygd. Denne begrensningen ligger bare i Speil.
 - Speil viser `RV_MV_1` som feil når sp-medlemskap svarer `UAVKLART_MED_BRUKERSPORSMAAL` eller ikke svarer for perioden til godkjenning (`useSkalViseMedlemskapsvarselSomFeil`). Det gjelder også i prod fra 26.11.
-- Beslutter ser ikke «Vurder vilkår», verken for medlemskap eller opptjening. Inngangsvilkårene er read only når oppgaven er en beslutteroppgave, også når beslutter har beslutteroppgavetilgang ([`211273712`](https://github.com/navikt/helse-speil/commit/211273712), 19.11). Før dette kunne beslutter med tilgang vurdere vilkårene.
-- En manuell medlemskapsvurdering kan ekspanderes i saksbehandlerhistorikken. Speil henter detaljene fra `GET /api/personer/{personId}/saksbehandlerhandlinger/{handlingId}/visning` i sp-medlemskap gjennom en egen proxy-rute ([`865e9ce3d`](https://github.com/navikt/helse-speil/commit/865e9ce3d), 19.11). Visningen har feltene «Medlemskap», «Journalposter» og «Begrunnelse». Statusen vises som «Oppfylt» eller «Ikke oppfylt» ([`f9b3bff`](https://github.com/navikt/helse-sp-medlemskap/commit/f9b3bff)). Automatiske og overførte vurderinger har ingen detaljer.
+- Beslutter ser ikke «Vurder vilkår», verken for medlemskap eller opptjening. Inngangsvilkårene er read only når oppgaven er en beslutteroppgave, også når beslutter har beslutteroppgavetilgang ([`211273712`](https://github.com/navikt/sp-speil/commit/211273712), 19.11). Før dette kunne beslutter med tilgang vurdere vilkårene.
+- En manuell medlemskapsvurdering kan ekspanderes i saksbehandlerhistorikken. Speil henter detaljene fra `GET /api/personer/{personId}/saksbehandlerhandlinger/{handlingId}/visning` i sp-medlemskap gjennom en egen proxy-rute ([`865e9ce3d`](https://github.com/navikt/sp-speil/commit/865e9ce3d), 19.11). Visningen har feltene «Medlemskap», «Journalposter» og «Begrunnelse». Statusen vises som «Oppfylt» eller «Ikke oppfylt» ([`f9b3bff`](https://github.com/navikt/sp-medlemskap/commit/f9b3bff)). Automatiske og overførte vurderinger har ingen detaljer.
 
 Før steget skrus på i prod:
 
@@ -656,9 +656,9 @@ Før steget skrus på i prod:
 
 Steg 7 skulle slå på `OVERSTYRING_AV_MEDLEMSKAP` og `useKanOverstyreMedlemskap` i prod. Steg 7 kom i prod 13.11, og overstyringen ble skrudd på i prod 26.11 ved at bryteren i sp-medlemskap og `useKanOverstyreMedlemskap` i Speil ble fjernet. Steg 8 slo på `MIGRER_VED_OPPSLAG` 16.11.
 
-Steget er i prod siden 10.11 ([`0bb81ad`](https://github.com/navikt/helse-speil/commit/0bb81ad27) i Speil og [`23efd40`](https://github.com/navikt/helse-sp-medlemskap/commit/23efd40) i sp-medlemskap).
+Steget er i prod siden 10.11 ([`0bb81ad`](https://github.com/navikt/sp-speil/commit/0bb81ad27) i Speil og [`23efd40`](https://github.com/navikt/sp-medlemskap/commit/23efd40) i sp-medlemskap).
 
-Den nye visningen ble standard i Speil 12.11, dagen før steg 7 ble skrudd på i prod ([`c09d2928f`](https://github.com/navikt/helse-speil/commit/c09d2928f)). Den gamle visningen og togglen «Ny medlemskapsvisning» er fjernet. Det måtte skje før steg 7: Etter steg 7 bruker beregningen svaret fra sp-medlemskap, mens statusen på grunnlaget fortsatt kommer fra Spleis sitt eget oppslag. Den gamle visningen brukte statusen på grunnlaget og kunne derfor vise et annet svar enn det beregningen faktisk bruker.
+Den nye visningen ble standard i Speil 12.11, dagen før steg 7 ble skrudd på i prod ([`c09d2928f`](https://github.com/navikt/sp-speil/commit/c09d2928f)). Den gamle visningen og togglen «Ny medlemskapsvisning» er fjernet. Det måtte skje før steg 7: Etter steg 7 bruker beregningen svaret fra sp-medlemskap, mens statusen på grunnlaget fortsatt kommer fra Spleis sitt eget oppslag. Den gamle visningen brukte statusen på grunnlaget og kunne derfor vise et annet svar enn det beregningen faktisk bruker.
 
 ### 7. Den nye appen gjør vurderingen
 
@@ -666,9 +666,9 @@ Behovet heter `Medlemskapsvurdering` og sendes ved vilkårsprøving, bak toggle.
 
 - Send `Medlemskapsvurdering { skjæringstidspunkt, medlemskapPeriodeFom, medlemskapPeriodeTom }` i tillegg til `Medlemskap`, og lagre `@løsning.Medlemskapsvurdering.id` på det nye grunnlaget.
 - Behold `Medlemskap` så lenge statusen på grunnlaget trengs. sp-medlemskap svarer bare med `id`, men `medlemskapstatus` på grunnlaget er påkrevd og brukes av Speil, spleis-api og reserveløsningen i steg 6.
-- Gjør som [`d8558c8`](https://github.com/navikt/helse-spleis/commit/d8558c8dc7fdf4a16ccb5a703a975cbf652e508e) gjorde for opptjening: Legg til `medlemskapsvurderingId: UUID?` i `Vilkårsgrunnlag`, og bruk `medlemskapsvurderingId ?: UUID.randomUUID()`. Id-en må være nullable fordi togglen først er på i dev, og fordi et behov sendt før togglen ble slått på, kan få en løsning uten id. Feltet på grunnlaget er fortsatt påkrevd. Fjern reserveverdien når togglen er på i prod og alle gamle behov er besvart.
+- Gjør som [`d8558c8`](https://github.com/navikt/sp-spleis/commit/d8558c8dc7fdf4a16ccb5a703a975cbf652e508e) gjorde for opptjening: Legg til `medlemskapsvurderingId: UUID?` i `Vilkårsgrunnlag`, og bruk `medlemskapsvurderingId ?: UUID.randomUUID()`. Id-en må være nullable fordi togglen først er på i dev, og fordi et behov sendt før togglen ble slått på, kan få en løsning uten id. Feltet på grunnlaget er fortsatt påkrevd. Fjern reserveverdien når togglen er på i prod og alle gamle behov er besvart.
 
-Steget er laget i Spleis bak togglen `MEDLEMSKAPSVURDERINGBEHOV`. Den ble skrudd på i dev 22.10 ([`d1032cc`](https://github.com/navikt/helse-spleis/commit/d1032cc94e)) og i prod 13.11 ([`57f2af1`](https://github.com/navikt/helse-spleis/commit/57f2af1aea)). Togglen ble fjernet fra koden 20.11 ([`25e4a4d`](https://github.com/navikt/helse-spleis/commit/25e4a4d6b5)) og fra prod-oppsettet 26.11. Reserveverdien `UUID.randomUUID()` er ikke fjernet ennå. Fjern den når alle behov som ble sendt før 13.11, er besvart.
+Steget er laget i Spleis bak togglen `MEDLEMSKAPSVURDERINGBEHOV`. Den ble skrudd på i dev 22.10 ([`d1032cc`](https://github.com/navikt/sp-spleis/commit/d1032cc94e)) og i prod 13.11 ([`57f2af1`](https://github.com/navikt/sp-spleis/commit/57f2af1aea)). Togglen ble fjernet fra koden 20.11 ([`25e4a4d`](https://github.com/navikt/sp-spleis/commit/25e4a4d6b5)) og fra prod-oppsettet 26.11. Reserveverdien `UUID.randomUUID()` er ikke fjernet ennå. Fjern den når alle behov som ble sendt før 13.11, er besvart.
 
 - `EventBusOversetter` sender alltid `Medlemskapsvurdering` sammen med `Medlemskap`.
 - `VilkårsgrunnlagRiver` er `interestedIn` i `@løsning.Medlemskapsvurdering.id`. Behovet står ikke i riverens behovliste, så løsninger uten det nye behovet blir fortsatt plukket opp.
@@ -707,8 +707,8 @@ Sammenligningen er midlertidig. Fjern den når vi vet nok om avvikene.
 
 #### Rekkefølgen da steg 7 ble skrudd på i prod
 
-- 12.11: sp-medlemskap begynte å ta imot forhåndsvurderinger fra LovMe i prod ([`ceb8b12`](https://github.com/navikt/helse-sp-medlemskap/commit/ceb8b12)). Den nye visningen ble standard i Speil (se [6b](#6b-vis-den-nye-appen-i-speil-uten-å-migrere)).
-- 12.11: `FORHANDSVURDERING_VENTETID` ble satt ned fra `PT5M` til `PT2M` ([`05a4f37`](https://github.com/navikt/helse-sp-medlemskap/commit/05a4f37)). sp-medlemskap har bare forhåndsvurderinger for søknader fra og med 12.11. De første ukene venter derfor de fleste arbeidstakere til fristen går ut.
+- 12.11: sp-medlemskap begynte å ta imot forhåndsvurderinger fra LovMe i prod ([`ceb8b12`](https://github.com/navikt/sp-medlemskap/commit/ceb8b12)). Den nye visningen ble standard i Speil (se [6b](#6b-vis-den-nye-appen-i-speil-uten-å-migrere)).
+- 12.11: `FORHANDSVURDERING_VENTETID` ble satt ned fra `PT5M` til `PT2M` ([`05a4f37`](https://github.com/navikt/sp-medlemskap/commit/05a4f37)). sp-medlemskap har bare forhåndsvurderinger for søknader fra og med 12.11. De første ukene venter derfor de fleste arbeidstakere til fristen går ut.
 - 13.11: `MEDLEMSKAPSVURDERINGBEHOV` ble skrudd på i prod i Spleis.
 
 Følg fortsatt med på volumet mot LovMe og alarmene for sp-medlemskap. Uten forhåndsvurdering slår både Spleis og sp-medlemskap opp i sparkel-medlemskap, og sp-medlemskap må svare både ved vilkårsprøving og ved beregning.
@@ -724,7 +724,7 @@ Spesialist krever totrinnsvurdering for alle saker med et aktivt `RV_MV_1`-varse
 
 En manuell vurdering i sp-medlemskap sender i tillegg en saksbehandlerhandling med `kreverTotrinnsvurdering = true`. Spesialist oppretter da en totrinnsvurdering for personen, og den gjenbrukes for alle perioder til den er ferdig. Skal saker med medlemskapsvarsel ikke gå til beslutter, må regelen i Spesialist endres. Det er ikke nok å endre det sp-medlemskap sender.
 
-19.11 ble det prøvd å kreve totrinnsvurdering bare når den manuelle vurderingen endrer om det blir utbetaling ([`873cb7f`](https://github.com/navikt/helse-sp-medlemskap/commit/873cb7f), [navikt/sas-issues#248](https://github.com/navikt/sas-issues/issues/248)). Endringen ble reversert samme dag ([`5803194`](https://github.com/navikt/helse-sp-medlemskap/commit/5803194)). En manuell vurdering krever derfor fortsatt alltid totrinnsvurdering.
+19.11 ble det prøvd å kreve totrinnsvurdering bare når den manuelle vurderingen endrer om det blir utbetaling ([`873cb7f`](https://github.com/navikt/sp-medlemskap/commit/873cb7f), [navikt/sp-sas-issues#248](https://github.com/navikt/sp-sas-issues/issues/248)). Endringen ble reversert samme dag ([`5803194`](https://github.com/navikt/sp-medlemskap/commit/5803194)). En manuell vurdering krever derfor fortsatt alltid totrinnsvurdering.
 
 Beslutter skal ikke vurdere medlemskap selv. Speil skjuler «Vurder vilkår» for beslutter (se [6b](#6b-vis-den-nye-appen-i-speil-uten-å-migrere)). sp-medlemskap stopper det ikke: `POST .../vilkarsvurderinger/manuell` sjekker ikke om saksbehandleren er beslutter for oppgaven.
 
@@ -743,9 +743,9 @@ Spleis tvinger ikke fram den nye praksisen. Godkjenner saksbehandler fortsatt p�
 
 Migreringen er skrudd på i prod i to omganger, etter at steg 7 var på:
 
-- 16.11: `MIGRER_VED_OPPSLAG` ble slått på i prod, så personen migreres når Speil slår den opp ([`8be99ec`](https://github.com/navikt/helse-sp-medlemskap/commit/8be99ec)).
-- 18.11: `PersonAvstemmingRiver` ble slått på ([`0702d2e`](https://github.com/navikt/helse-sp-medlemskap/commit/0702d2e)). Den er på i både dev og prod, uten egen bryter.
-- 19.11: Flere samtidige oppslag av samme person fra Speil ga feil fordi personen ble migrert to ganger samtidig. `PersonAvstemmingService` tar nå en advisory lock per person og sjekker migreringsloggen på nytt inne i transaksjonen ([`2fd1bc8`](https://github.com/navikt/helse-sp-medlemskap/commit/2fd1bc8)).
+- 16.11: `MIGRER_VED_OPPSLAG` ble slått på i prod, så personen migreres når Speil slår den opp ([`8be99ec`](https://github.com/navikt/sp-medlemskap/commit/8be99ec)).
+- 18.11: `PersonAvstemmingRiver` ble slått på ([`0702d2e`](https://github.com/navikt/sp-medlemskap/commit/0702d2e)). Den er på i både dev og prod, uten egen bryter.
+- 19.11: Flere samtidige oppslag av samme person fra Speil ga feil fordi personen ble migrert to ganger samtidig. `PersonAvstemmingService` tar nå en advisory lock per person og sjekker migreringsloggen på nytt inne i transaksjonen ([`2fd1bc8`](https://github.com/navikt/sp-medlemskap/commit/2fd1bc8)).
 
 Følg med på volumet fra `person_avstemming` og antall replikaer. Opptjening måtte skru avstemmingen av og på igjen i prod (se [steg 8](#steg-8-migrer-historikken)).
 
@@ -755,7 +755,7 @@ Steg 7 kan ikke lenger rulles tilbake. En person migreres bare én gang, så vur
 
 ### 9. Id-en i godkjenningsbehovet
 
-Som i [steg 9](#steg-9-id-en-i-godkjenningsbehovet). Gjort i [`22aa079`](https://github.com/navikt/helse-spleis/commit/22aa079509).
+Som i [steg 9](#steg-9-id-en-i-godkjenningsbehovet). Gjort i [`22aa079`](https://github.com/navikt/sp-spleis/commit/22aa079509).
 
 ### 10. Rydd opp
 
