@@ -1,5 +1,5 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
     // Kreves av ktors Resources-plugin for å generere serializers for @Resource-klassene
     alias(libs.plugins.kotlin.serialization)
     `java-test-fixtures`
@@ -23,7 +23,7 @@ dependencies {
     implementation(libs.ktor.serialization.jackson3)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.bundles.smiley4.ktor.openapi.tools)
-    implementation(libs.sykepenger.logging)
+    implementation(libs.sp.libs.logging)
     implementation(libs.httpclient5.fluent)
     implementation(libs.hikaricp)
     implementation(libs.postgresql)
