@@ -679,7 +679,7 @@ Statusen på grunnlaget og id-en kan peke på ulike vurderinger. Statusen kommer
 
 #### Forhåndsvurderinger fra LovMe
 
-sp-medlemskap gjør ikke alltid det samme oppslaget som Spleis. For arbeidstakere venter sp-medlemskap først på en forhåndsvurdering fra LovMe (`FORHANDSVURDERING_VENTETID`, nå `PT2M`, altså 2 minutter). LovMe forhåndsvurderer førstegangssøknader og kan ta hensyn til svarene i søknaden. Kommer det ingen forhåndsvurdering innen fristen, slår sp-medlemskap opp i sparkel-medlemskap selv. Andre yrkesaktiviteter får oppslag med en gang.
+sp-medlemskap gjør ikke alltid det samme oppslaget som Spleis. For arbeidstakere venter sp-medlemskap først på en forhåndsvurdering fra LovMe (`FORHANDSVURDERING_VENTETID`, nå `PT5S`, altså 5 sekunder). LovMe forhåndsvurderer førstegangssøknader og kan ta hensyn til svarene i søknaden. Kommer det ingen forhåndsvurdering innen fristen, slår sp-medlemskap opp i sparkel-medlemskap selv. Andre yrkesaktiviteter får oppslag med en gang.
 
 Svaret kan derfor være annerledes enn Spleis sitt synkrone oppslag. Vi forventer at forhåndsvurderingene oftere gir `JA`. Før kunne Spleis slå opp før LovMe hadde fått svarene i søknaden, og få `UAVKLART_MED_BRUKERSPORSMAAL`. Det er sp-medlemskap som skal gjelde. Vi lar derfor ikke Spleis vinne ved avvik, slik opptjening gjorde i sammenligningsuka.
 
@@ -710,6 +710,7 @@ Sammenligningen er midlertidig. Fjern den når vi vet nok om avvikene.
 - 12.11: sp-medlemskap begynte å ta imot forhåndsvurderinger fra LovMe i prod ([`ceb8b12`](https://github.com/navikt/sp-medlemskap/commit/ceb8b12)). Den nye visningen ble standard i Speil (se [6b](#6b-vis-den-nye-appen-i-speil-uten-å-migrere)).
 - 12.11: `FORHANDSVURDERING_VENTETID` ble satt ned fra `PT5M` til `PT2M` ([`05a4f37`](https://github.com/navikt/sp-medlemskap/commit/05a4f37)). sp-medlemskap har bare forhåndsvurderinger for søknader fra og med 12.11. De første ukene venter derfor de fleste arbeidstakere til fristen går ut.
 - 13.11: `MEDLEMSKAPSVURDERINGBEHOV` ble skrudd på i prod i Spleis.
+- 15.12: `FORHANDSVURDERING_VENTETID` ble satt ned fra `PT2M` til `PT5S`. Jobben for ventende behov kjører hvert 5. sekund, så i praksis venter vi 5–10 sekunder før vi slår opp selv.
 
 Følg fortsatt med på volumet mot LovMe og alarmene for sp-medlemskap. Uten forhåndsvurdering slår både Spleis og sp-medlemskap opp i sparkel-medlemskap, og sp-medlemskap må svare både ved vilkårsprøving og ved beregning.
 
